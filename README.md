@@ -36,15 +36,15 @@
 
 ```python
 cippy = {
-    "name"      : "Cyprian Kabana Kwatemba",
+    "name"      : "Cyprian Kabana",
     "alias"     : "Cippy",
     "role"      : "Data Engineer",
     "company"   : "Sybyl — Nairobi, Kenya 🇰🇪",
     "education" : "BSc Computer Science @ Mount Kenya University",
-    "community" : "Mentor — Everything Data Cohort 5",
+    "community" : "Mentor — Everything Data Cohort 5(Data Engineering Track)",
     "open_to"   : ["Data Engineering", "Analytics Engineering", "Remote Roles"],
     "currently" : "Building production-grade data lakes on Docker + AWS",
-    "mantra"    : "Ship pipelines. Build Africa's data future. Stay humble.",
+    "mantra"    : "Ship pipelines. Build Kenya's and Africa's data future. Stay humble.",
 }
 ```
 
@@ -81,7 +81,7 @@ cippy = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Data Lake</h3>
+      <h3> E-Commerce Data Lake</h3>
       <a href="https://github.com/CippyCabana1109/ecommerce-data-lake">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=CippyCabana1109&repo=ecommerce-data-lake&theme=tokyonight&hide_border=true" />
       </a>
@@ -95,7 +95,7 @@ cippy = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📡 M-Pesa Streaming Pipeline</h3>
+      <h3> M-Pesa Streaming Pipeline</h3>
       <a href="https://github.com/CippyCabana1109/mpesa-streaming-pipeline">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=CippyCabana1109&repo=mpesa-streaming-pipeline&theme=tokyonight&hide_border=true" />
       </a>
@@ -110,7 +110,7 @@ cippy = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🇰🇪 Kenyan Economic Data ETL</h3>
+      <h3>Kenyan Economic Data ETL</h3>
       <a href="https://github.com/CippyCabana1109/kenyan-economic-data-etl">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=CippyCabana1109&repo=kenyan-economic-data-etl&theme=tokyonight&hide_border=true" />
       </a>
@@ -123,16 +123,16 @@ cippy = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 More Coming Soon...</h3>
+      <h3> More Coming Soon...</h3>
       <br/>
       <p>Currently building:</p>
       <ul>
-        <li>🔧 Advanced dbt models with Redshift</li>
-        <li>📊 Analytics engineering showcase</li>
-        <li>🌍 Africa-focused data tools</li>
+        <li> Advanced dbt models with Redshift</li>
+        <li> Analytics engineering showcase</li>
+        <li> Africa-focused data tools</li>
       </ul>
       <br/>
-      <p><i>Watch this space 👀</i></p>
+      <p><i>Watch this space </i></p>
     </td>
   </tr>
 </table>
@@ -165,10 +165,10 @@ cippy = {
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                                                                   │
-│   🔥 ACTIVE:  E-Commerce Data Lake (Kafka + Spark + dbt)         │
-│   🧑‍🏫 MENTOR:  Everything Data Cohort 5 — 15 students growing    │
-│   🎯 TARGET:  Senior Data / Analytics Engineering roles          │
-│   🌍 VISION:  World-class data infrastructure built in Africa    │
+│       ACTIVE:  E-Commerce Data Lake (Kafka + Spark + dbt)         │
+│        MENTOR:  Everything Data Cohort 5 — 15 students growing    │
+│       TARGET:  Senior Data / Analytics Engineering roles          │
+│       VISION:  World-class data infrastructure built in Africa    │
 │                                                                   │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -177,10 +177,10 @@ cippy = {
 
 <div align="center">
 
-*"The pipeline never lies. Bad data in, bad decisions out."* 🔁
+*"The pipeline never lies. Bad data in, bad decisions out."* 
 
-**Open to Data Engineering & Analytics Engineering roles — Nairobi & Remote**
+**Open to Data Engineering and Analytics Engineering roles —Kenya and Beyond**
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cyprian-kabana-4044a2236?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 
 </div>
